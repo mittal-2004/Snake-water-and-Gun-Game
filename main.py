@@ -1,0 +1,35 @@
+
+'''
+1 for snake
+-1 for water
+0 for gun
+'''
+import random
+
+computer=random.choice([1,-1,0])
+
+youstr=input("Enter your choice:")
+youDict= {"s":1,"w":-1,"g":0}
+reverseDict={1:"Snake",0:"Gun",-1:"Water"}
+you=youDict[youstr]
+
+#by now we have two number variables i.e you and computer.
+print(f"Your choice:{reverseDict[you]}\nComputer Choice: {reverseDict[computer]}")
+if(computer==you):
+    print("Its a Draw")
+else:
+    if(computer==-1 and you==1):
+        print("You Won!")
+    elif(computer==-1 and you==0):
+        print("Computer Won!")
+    elif(computer==0 and you==1):
+        print("Computer Won!")
+    elif(computer==0 and you==-1):
+        print("You Won!")
+    elif(computer==1 and you==0):
+        print("You Won!")
+    elif(computer==1 and you==-1):
+        print("Computer Won!")
+    else:
+        print("Something went wrong...")
+
